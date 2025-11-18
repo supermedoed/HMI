@@ -1,0 +1,29 @@
+*GUI(1)*UserPrjDat:U:\робот 2\Дисплей_подталкиватель\Bin\fshmi.bin
+*GUI(1)*PicResDir:U:\робот 2\Дисплей_подталкиватель\Bin\Images\
+*GUI(1)*TtfResDir:U:\робот 2\Дисплей_подталкиватель\Bin\Fonts\
+*GUI(1)*AudResDir:U:\робот 2\Дисплей_подталкиватель\Bin\Audio\
+*GUI(1)*PlcDrvDir:U:\робот 2\Дисплей_подталкиватель\Bin\Device\
+*GUI(1)*MacroDir:U:\робот 2\Дисплей_подталкиватель\Bin\Macro\
+*GUI(1)*RcpDir:U:\робот 2\Дисплей_подталкиватель\temp\disk\hmi\rcp\
+*GUI(1)*SysFrmBuf:<XPixs>800</XPixs><YPixs>480</YPixs><ColorBits>16</ColorBits>
+*GUI(1)*HmiDir:U:\робот 2\Дисплей_подталкиватель\temp\disk\hmi\
+*GUI(1)*SdDir:U:\робот 2\Дисплей_подталкиватель\temp\disk\sd\
+*GUI(1)*Usb1Dir:U:\робот 2\Дисплей_подталкиватель\temp\disk\usb1\
+*GUI(1)*Usb2Dir:C:\Program Files (x86)\KIP\ELHART HMI Soft 2.x\Bin\
+*GUI(1)*MemFs:U:\робот 2\Дисплей_подталкиватель\temp\ramdisk\
+*GUI(1)*RunMode:SimPlc
+*GUI(1)*Debug:N
+*GUI(1)*SysFontDir:C:\Program Files (x86)\KIP\ELHART HMI Soft 2.x\Lib\Fonts\
+*GUI(1)*MapPort:1234
+*GUI(1)*SimRamSize:128
+*GUI(1)*SimExitTime:14400
+*GUI(1)*ClientMonit::Pid(0)
+*GUI(1)*LightSave 0 BackLight 10 LightPercent 3
+*GUI(1)*DoLoadTtfFile::Pid(0)
+*GUI(1)*loadTtfFile(C:\Program Files (x86)\KIP\ELHART HMI Soft 2.x\Lib\Fonts\puhui-regular.ttf) OK
+*GUI(1)*loadTtfFile(U:\робот 2\Дисплей_подталкиватель\Bin\Fonts\ARIAL.TTF) OK
+*GUI(1)*Touch::Pid(0),interval=0
+*GUI(1)*[1]HmiWinLoadUserData[67000]
+
+*GUI(17201)*MacMonitor(3)::Pid(0)
+*GUI(21101)*MacMonitor(4)::Pid(0)
