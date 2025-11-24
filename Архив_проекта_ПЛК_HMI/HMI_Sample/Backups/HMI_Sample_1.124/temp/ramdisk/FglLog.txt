@@ -1,0 +1,30 @@
+*GUI(1)*UserPrjDat:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\Bin\fshmi.bin
+*GUI(1)*PicResDir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\Bin\Images\
+*GUI(1)*TtfResDir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\Bin\Fonts\
+*GUI(1)*AudResDir:F:\HMI Soft\Bin\
+*GUI(1)*PlcDrvDir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\Bin\Device\
+*GUI(1)*MacroDir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\Bin\Macro\
+*GUI(1)*RcpDir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\temp\disk\hmi\rcp\
+*GUI(1)*SysFrmBuf:<XPixs>480</XPixs><YPixs>272</YPixs><ColorBits>16</ColorBits>
+*GUI(1)*HmiDir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\temp\disk\hmi\
+*GUI(1)*SdDir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\temp\disk\sd\
+*GUI(1)*Usb1Dir:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\temp\disk\usb1\
+*GUI(1)*Usb2Dir:F:\HMI Soft\Bin\
+*GUI(1)*MemFs:C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\temp\ramdisk\
+*GUI(1)*RunMode:SimPlc
+*GUI(1)*Debug:N
+*GUI(1)*SysFontDir:F:\HMI Soft\Lib\Fonts\
+*GUI(1)*MapPort:1234
+*GUI(1)*ProjectCheckSum(0x0, 0x12f23c4)
+*GUI(1)*ClientMonit::Pid(0)
+*GUI(1)*LightSave 0 BackLight 10 LightPercent 3
+*GUI(1)*DoLoadTtfFile::Pid(0)
+*GUI(1)*loadTtfFile(F:\HMI Soft\Lib\Fonts\msyh.ttf) OK
+*GUI(1)*loadTtfFile(C:\Documents and Settings\Белгород1\Рабочий стол\HMI_Sample\Bin\Fonts\MICROSS.TTF) OK
+*GUI(1)*Touch::Pid(0)
+*GUI(2001)*TOUCH_DOWN:(98,222)
+*GUI(2101)*TOUCH_UP:(98,222)
+*GUI(2601)*TOUCH_DOWN:(317,223)
+*GUI(2801)*TOUCH_UP:(317,223)
+*GUI(3001)*TOUCH_DOWN:(318,222)
+*GUI(3201)*TOUCH_UP:(318,222)
